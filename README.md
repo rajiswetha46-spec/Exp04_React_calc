@@ -9,7 +9,7 @@ To develop a Simple Calculator using React.js with clean and responsive design, 
 ## ALGORITHM:
 ### STEP 1
 Create a React App.
-###STEP 2
+### STEP 2
 Open a terminal and run:
 
 npx create-react-app simple-calculator
